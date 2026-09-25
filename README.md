@@ -9,11 +9,29 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Built with Codex](https://img.shields.io/badge/Built%20with-Codex-412991?logo=openai)
 
+<!-- showcase:banner:start -->
+> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
+<!-- showcase:banner:end -->
+
 ## Overview
 
 When you run several Codex CLI sessions at once, it's hard to tell which terminals are still alive, which `node.exe` belongs to which session, and how much of your token budget and rate-limit window is left. Codex already writes all of this to local rollout files under `~/.codex/sessions`. This app reads those files and shows them on one screen, with controls to start a new session in any folder or end a runaway one.
 
 It only reads session rollout files. It never opens `~/.codex/auth.json` or any other credential store.
+
+<!-- showcase:why-impact:start -->
+## 💡 Why I Built It
+
+With several Codex CLI sessions open it was hard to tell which terminals were alive, which process belonged to which session, and how much of the token budget was left.
+
+## 📈 Impact
+
+- One screen shows every live session, its token usage and the rate-limit windows, with start, stop and kill controls.
+- Reads only session rollout files and never touches credential stores.
+- Built in one afternoon from a two-prompt brief.
+
+`0 dependencies` · `22 rollouts parsed in live test`
+<!-- showcase:why-impact:end -->
 
 ## Features
 
@@ -86,6 +104,14 @@ python .\codex_session_manager.py --once
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+<!-- showcase:footer:start -->
+---
+
+<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
+
+**Related projects:** [Knowledge Base Assistant](https://github.com/Ark310/knowledge-base-assistant) · [BLNS: Sanctions Screening RAG](https://github.com/Ark310/blns-sanctions-screening-rag) · [Local LLM Setup](https://github.com/Ark310/local-llm-setup)
+<!-- showcase:footer:end -->
 
 ## Author
 
